@@ -99,3 +99,16 @@ def predict(datos: ClienteEntrada) -> PrediccionSalida:
             status_code=500,
             detail="No fue posible generar la predicción.",
         ) from exc
+@app.get("/info")
+def info() -> dict[str, object]:
+    return {
+        "servicio": "API predictiva de churn",
+        "autor": "Oscar Armando Loayza San Miguel",
+        "version_modelo": VERSION_MODELO,
+        "variables_entrada": [
+            "antiguedad",
+            "cargo_mensual",
+            "reclamos"
+        ],
+        "descripcion": "API para predecir probabilidad de abandono de clientes"
+    }
