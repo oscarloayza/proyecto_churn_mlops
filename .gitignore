@@ -21,3 +21,10 @@ models/*.pkl
 # Archivos del sistema operativo
 .DS_Store
 Thumbs.db
+
+# Logs generados por ejecución
+logs/*.log
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
